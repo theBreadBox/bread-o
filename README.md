@@ -1,58 +1,34 @@
-# bread-o
-👋 Brendan O’Flaherty
+
+#👋 Brendan O’Flaherty
+
+![GitHub followers](https://img.shields.io/github/followers/bread-o?style=flat&label=Followers)
+![GitHub stars](https://img.shields.io/github/stars/bread-o?style=flat&label=Stars)
+![Profile Views](https://komarev.com/ghpvc/?username=bread-o&color=grey)
 
 CTO • Sr. Blockchain Engineer • Full Stack Developer • Executive Advisor • Web3 Strategist
 
+### 🚀 About Me  
 A motivated technical leader with 10+ years of experience architecting complex systems, building high-impact engineering teams, and delivering AI-powered and blockchain-native solutions. Proven ability to design scalable platforms, integrate legacy systems with modern frameworks, and drive innovation across startups and enterprise organizations.
 
-🚀 Experience
-Billy Bets — Solution Architect / CTO
+### 🔥 Career Highlights
+- CTO of **Billy Bets**, an AI-powered sports betting platform integrating Polymarket, Kalshi & Overtime APIs.
+- Designed & deployed cross-chain smart contracts (Solana → Base migration for $BILLY token).
+- Former Director of Blockchain at **Now Media** creating tokenized content distribution frameworks.
+- Senior Web3 Engineer & Executive Advisor for **PepsiCo**, guiding enterprise blockchain strategy.
 
-January 2025 – Present
+### 🛠 Tech Stack
 
-Architected and developed Billy Bets, a full-stack AI-driven sports betting platform (concept → production).
+**Languages**  
+Python • TypeScript • Solidity • JavaScript • SQL • C/C++  
 
-Built and monetized Python-based AI chatbot APIs using x402 for user insights and automated interactions.
+**Frameworks**  
+Next.js • React • Node.js • FastAPI • Foundry • Docker  
 
-Engineered full technology stack: Next.js, React, TypeScript (frontend), Python + FastAPI (backend).
+**Blockchain / Web3**  
+Smart Contracts • Embedded Wallets • Token Standards • RPC/API Integrations  
 
-Designed robust DB schemas with PostgreSQL (Supabase + Neon) supporting analytics, CRUD, and user management.
-
-Integrated Web3 components including Privy embedded wallets, Ethers.js, and cross-chain tooling.
-
-Led the $BILLY token migration from Solana → Base.
-
-Connected and aggregated market data from Overtime Markets, Kalshi, and Polymarket APIs.
-
-Now Media — Director of Blockchain Technology
-
-March 2023 – May 2024
-
-Led all blockchain engineering initiatives across product, design, and R&D teams.
-
-Developed frameworks for tokenized media and decentralized content verification.
-
-Partnered with major legacy media brands to identify inefficiencies in digital distribution.
-
-Designed innovative smart contract standards enabling scalable UGC tokenization on L2 networks.
-
-PepsiCo Global — Sr. Web3 Engineer / Executive Advisor
-
-March 2022 – April 2023
-
-Collaborated cross-functionally to build new Web3 consumer experiences and upgrade legacy systems.
-
-Prototyped advanced data-processing systems to validate integration compatibility.
-
-Provided strategic advisory to senior leadership on blockchain GTM, best practices, and enterprise adoption.
-
-🛠 Skills
-
-Languages: Python, TypeScript, Solidity, JavaScript, SQL, C/C++, HTML/CSS
-AI Development: Chatbot architecture, NLP, model integration (LangChain, OpenAI), prompt engineering
-Blockchain/Web3: Smart contracts, embedded wallets, token standards, RPC/API integrations, architecture
-Frameworks/Tools: Next.js, React, Node.js, FastAPI, Ethers.js, Foundry, Docker, GitHub
-Professional: Project management, team leadership, developer relations, public speaking
+**AI**  
+NLP • Chatbot Architecture • LangChain • OpenAI Integration • Prompt Engineering
 
 🎓 Education
 
@@ -81,3 +57,6 @@ ERC-721 project with international real-world utility.
 
 Alivacious (2022) — ETH (0x89275fcd...e8)
 Legacy art project with RWA component generating $500k+ in <24 hrs.
+
+### 📊 GitHub Stats
+![Stats](https://github-readme-stats.vercel.app/api?username=bread-o&show_icons=true&theme=default)
