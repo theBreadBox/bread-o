@@ -10,25 +10,25 @@ I build scalable systems that merge AI, Web3, and real-world economics, shipping
 🧠 Core Competencies
 🧩 AI Engineering
 
-LLM-driven agent systems
+- LLM-driven agent systems
 
-LangChain, OpenAI, embeddings, RAG
+- LangChain, OpenAI, embeddings, RAG
 
-AI chatbot architecture + monetized APIs (x402)
+- AI chatbot architecture + monetized APIs (x402)
 
-Model integration for analytics, reasoning, and automation
+- Model integration for analytics, reasoning, and automation
 
 ⛓️ Blockchain / Web3
 
-Smart contract engineering (ERC-20 / 721 / 1155 / 6551 / custom standards)
+- Smart contract engineering (ERC-20 / 721 / 1155 / 6551 / custom standards)
 
-Token migrations, factories, L2 scaling
+- Token migrations, factories, L2 scaling
 
-Privy embedded wallets • Ethers.js
+- Privy embedded wallets • Ethers.js
 
-Prediction markets (Polymarket, Overtime V2, Kalshi)
+- Prediction markets (Polymarket, Overtime V2, Kalshi)
 
-On-chain media provenance & distribution
+- On-chain media provenance & distribution
 
 💻 Full-Stack Engineering
 
@@ -41,7 +41,7 @@ Postgres (Supabase • Neon)
 Docker • GitHub Actions • CI/CD
 
 🔥 Featured Work
-Billy Bets (2025 — CTO)
+- Billy Bets (2025 — CTO)
 
 AI-powered sports betting platform
 
@@ -55,7 +55,7 @@ Engineered Solana → Base migration for $BILLY Token
 
 Production-grade Postgres schema & real-time market ingestion
 
-NowPass — Now Media (2023)
+- NowPass — Now Media (2023)
 
 Web3 Loyalty Program · $1M+ Revenue
 📍 ETH: 0xbF476Fad...2A2
@@ -64,19 +64,19 @@ Sold-out ERC-721 with advanced tokenized media integrations
 
 Scalable L2-ready architecture for millions of users
 
-Sovereignty (2024)
+- Sovereignty (2024)
 
 Media Verification Protocol
 📍 BASE: 0x3E4A509D...6AF
 
 Custom ERC-1155 + factory enabling legacy brands to verify content on-chain
 
-Baghead Bros (2022)
+- Baghead Bros (2022)
 
 Nested On-Chain Gift Card System (ERC-6551)
 📍 ETH: 0x2d6c024b...39
 
-Alivacious (2022)
+- Alivacious (2022)
 
 RWA Art Project
 📍 ETH: 0x89275fcd...e8
@@ -84,16 +84,13 @@ RWA Art Project
 Generated $500k+ in under 24 hours
 
 🛠 Tech Stack
-Languages
-
+Languages:
 Python • TypeScript • Solidity • JavaScript • SQL • C/C++
 
-Frameworks
-
+Frameworks:
 Next.js • React • FastAPI • Node.js • Foundry • Docker
 
-Blockchain
-
+Blockchain:
 Ethers.js • Privy Wallets • Factory Patterns • ERC-20/721/1155/6551
 
 AI Tools
